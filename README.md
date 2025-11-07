@@ -43,4 +43,15 @@ Install the dependencies with
 pip install -r requirements.txt
 ```
 
+## Examples
+
+Here are some example detections made by the model:
+
+![Example 1](example_01.png)
+![Example 2](example_02.png)
+
+
+## More Information
+
+For a detailed breakdown of the CNN architecture, layer design, and their impact on classification accuracy, refer to the report **[`defensa_final.pdf`](defensa_final.pdf)** *(Spanish only)*.
 
